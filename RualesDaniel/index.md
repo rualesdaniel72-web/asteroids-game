@@ -1,0 +1,5 @@
+# Ruales Daniel
+- **Nombre:** Daniel Ruales
+- **Edad:** 21
+- **Profesión:** Estudiante de Desarrollo de Software y Programacion
+- **Correo electrónico:** rualesdaniel72@gmail.com
